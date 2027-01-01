@@ -1,0 +1,13 @@
+# Frontend
+node_modules/
+dist/
+built
+# Backend
+target/
+# Evnvironment & IDE
+.env
+.vscode/
+.idea/
+.settings/
+.project
+.classpath
